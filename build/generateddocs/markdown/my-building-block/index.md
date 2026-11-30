@@ -65,6 +65,11 @@ properties:
 required:
 - a
 - b
+x-bblocks-metadata:
+  itemIdentifier: ogc.my-building-block
+  register: https://ogcincubator.github.io/bblocks/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2024-02-08'
 
 ```
 
